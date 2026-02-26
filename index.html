@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pesantren Ramadhan: Ekologi</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Pesantren Ramadhan Ekologi</h1>
+      <p>Menjadi Khalifah yang Menjaga Keseimbangan Bumi Allah</p>
+    </header>
+
+    <div class="container">
+      <main id="landing-page">
+        <div class="card-grid">
+          <div class="card" onclick="bukaDetail('kelestarian')">
+            <div class="card-icon">🌍</div>
+            <h2>Kelestarian Lingkungan</h2>
+            <p>
+              Pahami peran manusia sebagai Khalifah dan pentingnya menjaga Mizan
+              (keseimbangan) bumi.
+            </p>
+          </div>
+          <div class="card" onclick="bukaDetail('kebersihan')">
+            <div class="card-icon">🧹</div>
+            <h2>Kebersihan Lingkungan</h2>
+            <p>
+              Lebih dari sekadar suci, temukan bagaimana menyingkirkan gangguan
+              di jalan bernilai sedekah.
+            </p>
+          </div>
+          <div class="card" onclick="bukaDetail('hemat')">
+            <div class="card-icon">💡</div>
+            <h2>Hemat Energi</h2>
+            <p>
+              Hindari sifat Israf dan Tabdzir. Latih logikamu dalam mengelola
+              sumber daya titipan Allah.
+            </p>
+          </div>
+        </div>
+      </main>
+
+      <main id="detail-page" class="hidden">
+        <button class="btn-kembali" onclick="kembaliKeHome()">
+          &#8592; Kembali
+        </button>
+
+        <div class="detail-header">
+          <h2 id="detail-judul">Judul Topik</h2>
+          <p id="detail-deskripsi">Deskripsi singkat akan muncul di sini.</p>
+        </div>
+
+        <div class="action-buttons">
+          <button
+            class="btn-action btn-materi"
+            onclick="tampilkanKonten('materi')"
+          >
+            📚 Pelajari Materi
+          </button>
+          <button
+            class="btn-action btn-interaksi"
+            onclick="tampilkanKonten('interaksi')"
+          >
+            🎮 Mulai Interaksi
+          </button>
+        </div>
+
+        <div id="content-area" class="hidden"></div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

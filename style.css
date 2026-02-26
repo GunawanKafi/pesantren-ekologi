@@ -1,0 +1,176 @@
+/* Deklarasi Palet Warna */
+:root {
+  --hijau: #2e7d32; /* Hijau utama */
+  --hijau-muda: #4caf50;
+  --putih: #ffffff;
+  --kulit: #fad6a5; /* Warna kulit/krem hangat */
+  --kuning: #ffb300; /* Kuning cerah untuk tombol/aksen */
+  --teks-gelap: #333333;
+}
+
+/* Reset & Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--kulit);
+  color: var(--teks-gelap);
+  line-height: 1.6;
+}
+
+/* Utility Classes */
+.hidden {
+  display: none !important;
+}
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  background-color: var(--hijau);
+  color: var(--putih);
+  text-align: center;
+  padding: 40px 20px;
+  border-bottom: 5px solid var(--kuning);
+  border-radius: 0 0 20px 20px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Landing Page: Grid Cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: var(--putih);
+  border: 2px solid var(--hijau-muda);
+  border-radius: 15px;
+  padding: 30px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(46, 125, 50, 0.2);
+  border-color: var(--kuning);
+}
+
+.card-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  color: var(--hijau);
+  margin-bottom: 10px;
+}
+
+/* Halaman Detail (Sub-Topik) */
+#detail-page {
+  background-color: var(--putih);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.btn-kembali {
+  background-color: transparent;
+  color: var(--hijau);
+  border: 2px solid var(--hijau);
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 20px;
+  float: left;
+  transition: all 0.2s;
+}
+
+.btn-kembali:hover {
+  background-color: var(--hijau);
+  color: var(--putih);
+}
+
+.detail-header {
+  clear: both;
+  margin-bottom: 30px;
+}
+.detail-header h2 {
+  color: var(--hijau);
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.detail-header p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Tombol Aksi Pembelah Halaman */
+.action-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.btn-action {
+  flex: 1;
+  max-width: 300px;
+  padding: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    filter 0.2s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-action:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.btn-materi {
+  background-color: var(--hijau);
+  color: var(--putih);
+}
+
+.btn-interaksi {
+  background-color: var(--kuning);
+  color: var(--teks-gelap);
+}
+
+/* Area Konten Dinamis */
+#content-area {
+  margin-top: 40px;
+  padding: 20px;
+  border-top: 2px dashed #ccc;
+}
